@@ -1,0 +1,19 @@
+Target: http://localhost:8081
+Bot:    chrome (Mozilla/5.0 (Windows NT 10.0; Win64; x64...)
+Requests: 200, Concurrency: 20
+------------------------------------------------------------
+  ...50/200 done
+  ...100/200 done
+  ...150/200 done
+  ...200/200 done
+------------------------------------------------------------
+Total time: 7.54s
+Requests/sec: 26.5
+Avg response time: 736ms
+Min response time: 4ms
+Max response time: 5161ms
+Status codes:
+  200: 125
+  404: 42
+  410: 33
+DB queries during run: 10189

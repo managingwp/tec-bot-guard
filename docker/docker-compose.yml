@@ -1,0 +1,53 @@
+services:
+  db:
+    image: mariadb:11
+    container_name: tec-bot-guard-db
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: wordpress
+      MYSQL_USER: wordpress
+      MYSQL_PASSWORD: wordpress
+    volumes:
+      - db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  wordpress:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: tec-bot-guard-wp
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8081:80"
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress
+      WORDPRESS_DB_NAME: wordpress
+      WORDPRESS_DEBUG: "1"
+      # Enable the advanced-cache.php drop-in (WP_CACHE must be true for
+      # WordPress to load it). The plugin's Activator also tries to set this,
+      # but in containers wp-config.php is often not writable by the plugin.
+      WORDPRESS_CONFIG_EXTRA: "define('WP_CACHE', true);"
+    volumes:
+      # Mount the plugin source so changes are live.
+      - ../tec-bot-guard:/var/www/html/wp-content/plugins/tec-bot-guard
+      # Mount the upstream TEC plugins (reference, installed into the site).
+      - ../plugins/the-events-calendar:/var/www/html/wp-content/plugins/the-events-calendar
+      - ../plugins/event-tickets:/var/www/html/wp-content/plugins/event-tickets
+      - ../plugins/event-tickets-plus:/var/www/html/wp-content/plugins/event-tickets-plus
+      # Seed script + entrypoint.
+      - ./seed.sh:/usr/local/bin/tec-seed.sh
+      - ./entrypoint.sh:/usr/local/bin/tec-entrypoint.sh
+    entrypoint: ["/usr/local/bin/tec-entrypoint.sh"]
+
+volumes:
+  db_data:

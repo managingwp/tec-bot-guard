@@ -1,0 +1,24 @@
+# Upstream TEC plugins are reference-only (see AGENTS.md) — do NOT commit them.
+plugins/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Logs / build artifacts
+*.log
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+.phpunit.result.cache
+composer.lock
+
+*.zip
+
+# Release output
+/dist/
+/plans

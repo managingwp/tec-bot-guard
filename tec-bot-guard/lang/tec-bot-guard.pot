@@ -1,0 +1,710 @@
+# Copyright (C) 2026 TEC Bot Guard Contributors
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: TEC Bot Guard 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/tec-bot-guard\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-08-26T20:55:49+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: tec-bot-guard\n"
+
+#. Plugin Name of the plugin
+#: tec-bot-guard.php
+#: src/Cache_Admin.php:138
+#: src/Cache_Admin.php:140
+#: src/Log_Viewer.php:77
+#: src/Settings.php:189
+#: src/Settings.php:190
+#: src/Settings.php:404
+msgid "TEC Bot Guard"
+msgstr ""
+
+#. Description of the plugin
+#: tec-bot-guard.php
+msgid "Companion plugin for The Events Calendar that limits server resource usage from AI and scraping bots hitting dynamic event archive URLs. Blocks, caches, and rate-limits bot traffic before the full WordPress + TEC init runs."
+msgstr ""
+
+#. Author of the plugin
+#: tec-bot-guard.php
+msgid "TEC Bot Guard Contributors"
+msgstr ""
+
+#. Author URI of the plugin
+#: tec-bot-guard.php
+msgid "https://github.com/managingwp/tec-bot-guard"
+msgstr ""
+
+#: mu-plugin/tec-bot-guard-mu.php:134
+#: src/Blocker.php:237
+msgid "Too Many Requests"
+msgstr ""
+
+#: mu-plugin/tec-bot-guard-mu.php:135
+#: src/Blocker.php:235
+#: src/Cache_Admin.php:77
+#: src/Log_Viewer.php:330
+msgid "Forbidden"
+msgstr ""
+
+#: src/Blocker.php:236
+msgid "Gone"
+msgstr ""
+
+#: src/Blocker.php:240
+msgid "Request blocked"
+msgstr ""
+
+#. translators: 1: number of files, 2: human-readable size.
+#: src/Cache_Admin.php:108
+#, php-format
+msgid "TEC Bot Guard cache cleared — %1$d files, %2$s."
+msgstr ""
+
+#: src/Cache_Admin.php:150
+#: src/Settings.php:660
+msgid "Clear cache"
+msgstr ""
+
+#: src/Cache_Admin.php:153
+msgid "Flush the TEC Bot Guard page cache"
+msgstr ""
+
+#: src/Cache_Admin.php:163
+#: src/Settings.php:210
+#: src/Settings.php:972
+msgid "Settings"
+msgstr ""
+
+#: src/Log_Viewer.php:33
+msgid "Cache hit"
+msgstr ""
+
+#: src/Log_Viewer.php:34
+msgid "Cache miss"
+msgstr ""
+
+#: src/Log_Viewer.php:35
+msgid "Cache stored"
+msgstr ""
+
+#: src/Log_Viewer.php:36
+msgid "Rate limited"
+msgstr ""
+
+#: src/Log_Viewer.php:37
+msgid "Blocked"
+msgstr ""
+
+#: src/Log_Viewer.php:38
+msgid "Challenge"
+msgstr ""
+
+#: src/Log_Viewer.php:39
+msgid "iCal disabled"
+msgstr ""
+
+#: src/Log_Viewer.php:40
+msgid "Passed"
+msgstr ""
+
+#: src/Log_Viewer.php:93
+msgid "Request Log"
+msgstr ""
+
+#: src/Log_Viewer.php:98
+msgid "Request logging is disabled or the log directory is not writable. Enable it in the Settings tab to start collecting entries."
+msgstr ""
+
+#: src/Log_Viewer.php:105
+msgid "Status:"
+msgstr ""
+
+#: src/Log_Viewer.php:106
+#: src/Settings.php:1047
+msgid "Active"
+msgstr ""
+
+#: src/Log_Viewer.php:106
+msgid "Inactive"
+msgstr ""
+
+#: src/Log_Viewer.php:108
+msgid "Directory:"
+msgstr ""
+
+#: src/Log_Viewer.php:109
+msgid "none"
+msgstr ""
+
+#: src/Log_Viewer.php:111
+msgid "File size:"
+msgstr ""
+
+#: src/Log_Viewer.php:114
+msgid "Entries:"
+msgstr ""
+
+#: src/Log_Viewer.php:117
+msgid "Rotated files:"
+msgstr ""
+
+#: src/Log_Viewer.php:126
+msgid "Action:"
+msgstr ""
+
+#: src/Log_Viewer.php:128
+msgid "All actions"
+msgstr ""
+
+#: src/Log_Viewer.php:135
+msgid "Per page:"
+msgstr ""
+
+#: src/Log_Viewer.php:142
+#: src/Tag_Filter.php:119
+msgid "Filter"
+msgstr ""
+
+#: src/Log_Viewer.php:145
+msgid "Auto-refresh (5 s)"
+msgstr ""
+
+#: src/Log_Viewer.php:149
+msgid "Clear the entire request log? This cannot be undone."
+msgstr ""
+
+#: src/Log_Viewer.php:152
+msgid "Clear log"
+msgstr ""
+
+#: src/Log_Viewer.php:158
+msgid "Time"
+msgstr ""
+
+#: src/Log_Viewer.php:159
+msgid "IP"
+msgstr ""
+
+#: src/Log_Viewer.php:160
+msgid "Method"
+msgstr ""
+
+#: src/Log_Viewer.php:161
+msgid "URL"
+msgstr ""
+
+#: src/Log_Viewer.php:162
+msgid "Layer"
+msgstr ""
+
+#: src/Log_Viewer.php:163
+msgid "Action"
+msgstr ""
+
+#: src/Log_Viewer.php:164
+msgid "Status"
+msgstr ""
+
+#: src/Log_Viewer.php:165
+msgid "ms"
+msgstr ""
+
+#: src/Log_Viewer.php:166
+msgid "Note"
+msgstr ""
+
+#: src/Log_Viewer.php:173
+#: src/Log_Viewer.php:291
+msgid "No log entries yet — enable logging and visit a protected URL."
+msgstr ""
+
+#. translators: 1: current page, 2: total pages, 3: total entries
+#: src/Log_Viewer.php:189
+#, php-format
+msgid "Page %1$d of %2$d (%3$s entries)"
+msgstr ""
+
+#: src/Log_Viewer.php:196
+msgid "Newer"
+msgstr ""
+
+#: src/Log_Viewer.php:199
+msgid "Older"
+msgstr ""
+
+#: src/Settings.php:257
+#: src/Settings.php:473
+#: src/Settings.php:493
+msgid "General"
+msgstr ""
+
+#: src/Settings.php:265
+#: src/Settings.php:474
+#: src/Settings.php:561
+msgid "Bot Blocking"
+msgstr ""
+
+#: src/Settings.php:273
+#: src/Settings.php:475
+#: src/Settings.php:621
+msgid "Caching"
+msgstr ""
+
+#: src/Settings.php:281
+#: src/Settings.php:477
+#: src/Settings.php:791
+msgid "Rate Limiting"
+msgstr ""
+
+#: src/Settings.php:289
+msgid "Export Endpoints"
+msgstr ""
+
+#: src/Settings.php:297
+#: src/Settings.php:902
+msgid "Request Logging"
+msgstr ""
+
+#: src/Settings.php:407
+msgid "Limit server resource usage from AI and scraping bots hitting dynamic event archive URLs. Configure which layers are active below."
+msgstr ""
+
+#: src/Settings.php:476
+#: src/Settings.php:710
+msgid "Date Window"
+msgstr ""
+
+#: src/Settings.php:478
+msgid "iCal"
+msgstr ""
+
+#: src/Settings.php:479
+msgid "Advanced"
+msgstr ""
+
+#: src/Settings.php:480
+#: src/Settings.php:874
+msgid "Performance"
+msgstr ""
+
+#: src/Settings.php:496
+msgid "Enable plugin"
+msgstr ""
+
+#: src/Settings.php:500
+msgid "Master switch. When off, all protection layers are disabled."
+msgstr ""
+
+#: src/Settings.php:505
+msgid "mu-plugin status"
+msgstr ""
+
+#: src/Settings.php:511
+msgid "Detected TEC slugs"
+msgstr ""
+
+#: src/Settings.php:518
+msgid "Potential Issues"
+msgstr ""
+
+#: src/Settings.php:521
+msgid "Tag count"
+msgstr ""
+
+#. translators: 1: tag count, 2: estimated queries per page load.
+#: src/Settings.php:528
+#, php-format
+msgid "⚠️ %1$d tags detected. The Events Calendar builds one canonical URL per tag on the front-end tag filter, running ~2 database queries per tag (≈%2$d queries per page load). Enable the improved tag filter on the Performance tab."
+msgstr ""
+
+#. translators: %d: tag count.
+#: src/Settings.php:535
+#, php-format
+msgid "%d tags — improved filter active."
+msgstr ""
+
+#. translators: %d: tag count.
+#: src/Settings.php:541
+#, php-format
+msgid "%d tags — no action needed."
+msgstr ""
+
+#: src/Settings.php:564
+msgid "Block known bots"
+msgstr ""
+
+#: src/Settings.php:568
+msgid "Block requests from known bot user-agents on protected URLs."
+msgstr ""
+
+#: src/Settings.php:573
+msgid "Allow Googlebot"
+msgstr ""
+
+#: src/Settings.php:577
+msgid "Never block Googlebot, even on protected URLs."
+msgstr ""
+
+#: src/Settings.php:582
+msgid "Block status code"
+msgstr ""
+
+#: src/Settings.php:592
+msgid "Bot response mode"
+msgstr ""
+
+#: src/Settings.php:595
+msgid "Hard block (status code above)"
+msgstr ""
+
+#: src/Settings.php:596
+msgid "JS challenge (proof-of-work)"
+msgstr ""
+
+#: src/Settings.php:598
+msgid "Hard block returns the status code immediately. JS challenge serves a lightweight page that requires JavaScript to pass, reducing false positives on legit SEO crawlers."
+msgstr ""
+
+#: src/Settings.php:602
+msgid "Bot user-agents"
+msgstr ""
+
+#: src/Settings.php:605
+msgid "One user-agent fragment per line. Matched case-insensitively as substrings."
+msgstr ""
+
+#: src/Settings.php:624
+msgid "Enable caching"
+msgstr ""
+
+#: src/Settings.php:628
+msgid "Serve cached HTML for protected URLs (via advanced-cache.php drop-in)."
+msgstr ""
+
+#: src/Settings.php:633
+msgid "Enable TEC HTML cache"
+msgstr ""
+
+#: src/Settings.php:637
+msgid "Enable The Events Calendar built-in HTML cache for List and Day views (Month is cached by default)."
+msgstr ""
+
+#: src/Settings.php:642
+msgid "Cache TTL (seconds)"
+msgstr ""
+
+#: src/Settings.php:648
+msgid "Cache status"
+msgstr ""
+
+#. translators: 1: number of cached files, 2: human-readable size.
+#: src/Settings.php:654
+#, php-format
+msgid "%1$d files, %2$s"
+msgstr ""
+
+#: src/Settings.php:662
+msgid "Removes all cached calendar pages. The cache rebuilds on the next visit."
+msgstr ""
+
+#: src/Settings.php:667
+msgid "Cache Headers"
+msgstr ""
+
+#: src/Settings.php:670
+msgid "Cache headers on rejects"
+msgstr ""
+
+#: src/Settings.php:674
+msgid "Send Cache-Control / Expires on 403/410 rejections so a front cache (nginx, Cloudflare, Varnish) serves repeat bot hits without PHP. Never applied to 429 rate-limit responses."
+msgstr ""
+
+#: src/Settings.php:676
+msgid "Uses the cache TTL from the Caching section above."
+msgstr ""
+
+#: src/Settings.php:680
+msgid "Cache meta tags in cached pages"
+msgstr ""
+
+#: src/Settings.php:684
+msgid "Inject <meta http-equiv> Cache-Control / Expires tags into the <head> of cached calendar pages, so every hit (from the drop-in or any upstream cache) carries the caching hints in the HTML itself."
+msgstr ""
+
+#: src/Settings.php:689
+msgid "Cache headers on cached responses"
+msgstr ""
+
+#: src/Settings.php:693
+msgid "Send Cache-Control / Expires / Last-Modified HTTP headers on cached page hits, and answer If-Modified-Since with 304 Not Modified (saves bandwidth for re-crawling bots)."
+msgstr ""
+
+#: src/Settings.php:713
+msgid "Enable date window"
+msgstr ""
+
+#: src/Settings.php:717
+msgid "Reject calendar dates outside a canonical window with 410 Gone, collapsing the infinite date tree crawlers walk."
+msgstr ""
+
+#: src/Settings.php:722
+msgid "Canonical window (months)"
+msgstr ""
+
+#: src/Settings.php:725
+msgid "Keep the current month plus/minus this many months crawlable. Dates outside the window are rejected with 410 Gone."
+msgstr ""
+
+#: src/Settings.php:729
+msgid "Apply to"
+msgstr ""
+
+#: src/Settings.php:733
+msgid "Bots only (recommended)"
+msgstr ""
+
+#: src/Settings.php:735
+msgid "Only requests from known bot user-agents are checked. Real users can still browse old dates."
+msgstr ""
+
+#: src/Settings.php:738
+msgid "All requests"
+msgstr ""
+
+#: src/Settings.php:740
+msgid "Every request is checked, regardless of user-agent. Stronger URL-space collapse, but real visitors hitting old dates get 410."
+msgstr ""
+
+#: src/Settings.php:744
+msgid "Enforce at"
+msgstr ""
+
+#: src/Settings.php:748
+msgid "mu-plugin (default)"
+msgstr ""
+
+#: src/Settings.php:750
+msgid "Runs on plugins_loaded before The Events Calendar loads — skips TEC and the main query."
+msgstr ""
+
+#: src/Settings.php:753
+msgid "Blocker (template_redirect)"
+msgstr ""
+
+#: src/Settings.php:755
+msgid "Simplest, but WordPress and TEC have already booted by then."
+msgstr ""
+
+#: src/Settings.php:758
+msgid "Drop-in (advanced-cache.php)"
+msgstr ""
+
+#: src/Settings.php:760
+msgid "Runs before WordPress core loads — deepest savings, but the most complex to maintain."
+msgstr ""
+
+#: src/Settings.php:764
+msgid "Example out-of-window URLs"
+msgstr ""
+
+#: src/Settings.php:766
+msgid "Five example URLs with dates outside the configured window (computed relative to today). Test them with a bot user-agent, e.g.:"
+msgstr ""
+
+#: src/Settings.php:794
+msgid "Enable rate limiting"
+msgstr ""
+
+#: src/Settings.php:798
+msgid "Rate-limit requests per IP on protected URLs."
+msgstr ""
+
+#: src/Settings.php:803
+msgid "Requests per minute"
+msgstr ""
+
+#: src/Settings.php:809
+msgid "Rate-limit status code"
+msgstr ""
+
+#: src/Settings.php:830
+msgid "iCal / Outlook Exports"
+msgstr ""
+
+#: src/Settings.php:833
+msgid "Block scope"
+msgstr ""
+
+#: src/Settings.php:836
+msgid "Allow all requests"
+msgstr ""
+
+#: src/Settings.php:837
+msgid "Block bots only"
+msgstr ""
+
+#: src/Settings.php:838
+msgid "Block everyone"
+msgstr ""
+
+#: src/Settings.php:840
+msgid "Who gets blocked on the enabled export endpoints below. \"Block bots only\" uses the bot user-agent list from the Bot Blocking tab."
+msgstr ""
+
+#: src/Settings.php:844
+msgid "Disable iCal export"
+msgstr ""
+
+#: src/Settings.php:848
+msgid "Return 410 Gone for ?ical=1 requests."
+msgstr ""
+
+#: src/Settings.php:853
+msgid "Disable Outlook iCal export"
+msgstr ""
+
+#: src/Settings.php:857
+msgid "Return 410 Gone for ?outlook-ical=1 requests."
+msgstr ""
+
+#: src/Settings.php:877
+msgid "Front-end tag filter"
+msgstr ""
+
+#: src/Settings.php:880
+msgid "Disabled (default)"
+msgstr ""
+
+#: src/Settings.php:881
+msgid "Dropdown form"
+msgstr ""
+
+#: src/Settings.php:882
+msgid "AJAX search"
+msgstr ""
+
+#: src/Settings.php:884
+msgid "The Events Calendar builds one canonical URL per tag on tag filters, running ~2 database queries per tag. This replaces that with a single query. Use the [tec_bot_guard_tag_filter] shortcode to render the filter."
+msgstr ""
+
+#: src/Settings.php:905
+msgid "Enable request logging"
+msgstr ""
+
+#: src/Settings.php:909
+msgid "Log every request to a protected TEC URL and what the plugin did with it (served from cache, cached, rate-limited, blocked, challenged, iCal disabled, or passed through)."
+msgstr ""
+
+#: src/Settings.php:911
+msgid "Disabled by default. When enabled, entries are buffered in memory and written once per request, so logging has negligible impact on response time."
+msgstr ""
+
+#: src/Settings.php:915
+msgid "Log directory"
+msgstr ""
+
+#: src/Settings.php:919
+msgid "Auto-detected (outside the WordPress root):"
+msgstr ""
+
+#: src/Settings.php:924
+msgid "No writable log directory found. Logging is inactive — check permissions for the auto-detected locations."
+msgstr ""
+
+#: src/Settings.php:927
+msgid "Override (optional)"
+msgstr ""
+
+#: src/Settings.php:929
+msgid "Leave empty to auto-detect a folder outside the WordPress root (e.g. a sibling of the web root). The folder is never web-accessible."
+msgstr ""
+
+#: src/Settings.php:933
+msgid "Max log size (MB)"
+msgstr ""
+
+#: src/Settings.php:936
+msgid "When the log exceeds this size it is rotated (5 files kept)."
+msgstr ""
+
+#: src/Settings.php:941
+msgid "Protected URL Patterns"
+msgstr ""
+
+#: src/Settings.php:944
+msgid "Regex patterns"
+msgstr ""
+
+#: src/Settings.php:947
+msgid "One regex per line, matched against the full request URI. These identify the dynamic event URLs to protect."
+msgstr ""
+
+#: src/Settings.php:973
+msgid "Logs"
+msgstr ""
+
+#: src/Settings.php:1000
+msgid "List view + tribe-bar-date"
+msgstr ""
+
+#: src/Settings.php:1001
+msgid "Ugly form + eventDate"
+msgstr ""
+
+#: src/Settings.php:1009
+msgid "List page 2 + tribe-bar-date"
+msgstr ""
+
+#: src/Settings.php:1010
+msgid "Month view path"
+msgstr ""
+
+#: src/Settings.php:1011
+msgid "Day path"
+msgstr ""
+
+#: src/Settings.php:1030
+msgid "Unknown"
+msgstr ""
+
+#: src/Settings.php:1038
+msgid "Not installed"
+msgstr ""
+
+#: src/Settings.php:1039
+msgid "The mu-plugin is not installed. Deactivate and reactivate the plugin to install it."
+msgstr ""
+
+#: src/Settings.php:1048
+msgid "The mu-plugin is installed and up to date. It runs before The Events Calendar loads."
+msgstr ""
+
+#: src/Settings.php:1050
+msgid "Outdated"
+msgstr ""
+
+#: src/Settings.php:1051
+msgid "The installed mu-plugin differs from the bundled version. Deactivate and reactivate the plugin to update it."
+msgstr ""
+
+#: src/Settings.php:1074
+msgid "Events URL slug:"
+msgstr ""
+
+#: src/Settings.php:1079
+msgid "Single event URL slug:"
+msgstr ""
+
+#: src/Settings.php:1084
+msgid "Detected from The Events Calendar settings (Events → Settings → General → Viewing). Used for the example out-of-window URLs and the default protected patterns."
+msgstr ""
+
+#: src/Tag_Filter.php:134
+msgid "Search tags…"
+msgstr ""

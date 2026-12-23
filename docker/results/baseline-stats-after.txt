@@ -1,0 +1,2 @@
+tec-bot-guard-wp 1.71% 328.9MiB / 23.47GiB
+tec-bot-guard-db 0.02% 151.4MiB / 23.47GiB

@@ -1,0 +1,3 @@
+# Exclude the upstream plugins from the Docker build context.
+# They are mounted as volumes at runtime, not baked into the image.
+../plugins/
